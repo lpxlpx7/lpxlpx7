@@ -6,7 +6,7 @@
 
 </div>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
 </p>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lpxlpx7&theme=tokyonight" alt="GitHub Stats" />
