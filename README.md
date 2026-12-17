@@ -37,15 +37,3 @@
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
 </p>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lpxlpx7&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lpxlpx7&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=lpxlpx7&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lpxlpx7&theme=tokyonight&utcOffset=9" alt="Productive Time" />
-</p>
